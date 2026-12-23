@@ -1,0 +1,1 @@
+import{r as t,j as e}from"./vendor-ui.C3fdDuQ5.js";import"./index.CU4dDgO7.js";import"./vendor-ai.BT4Vbwig.js";import"./vendor-zod.BjToE6Dg.js";const c=function(){const[o,r]=t.useState("http://127.0.0.1:18765/stream?count=20&interval=1000&pauseAt=3&pauseMs=45000"),[a,n]=t.useState("Ready");return t.useRef(null),e.jsx("p",{children:"Prototype disabled"})};export{c as component};
